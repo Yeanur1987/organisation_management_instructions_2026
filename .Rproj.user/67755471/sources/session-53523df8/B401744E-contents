@@ -1,0 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap');
+
+:root {
+  --bs-body-font-family: "Noto Serif Bengali", serif;
+  --bs-body-font-size: 18px;
+  --bs-body-line-height: 1.8;
+  --book-ink: #20312f;
+  --book-accent: #176054;
+  --book-tint: #edf6f3;
+  --book-border: #cddbd6;
+}
+
+body {
+  font-family: "Noto Serif Bengali", serif;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+main.content {
+  color: var(--book-ink);
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Noto Serif Bengali", serif;
+  color: var(--book-ink);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+h1 { font-size: 30px; }
+h2 { font-size: 25px; }
+h3 { font-size: 22px; }
+h4 { font-size: 19px; }
+
+main.content p {
+  line-height: 1.8;
+  margin-bottom: .9em;
+}
+
+main.content li {
+  line-height: 1.7;
+}
+
+#quarto-sidebar {
+  font-family: "Noto Serif Bengali", serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.sidebar-title {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.sidebar-item-text {
+  line-height: 1.6;
+}
+
+.sidebar-item .active {
+  font-weight: 600;
+}
+
+#TOC {
+  font-family: "Noto Serif Bengali", serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#toc-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+main.content .footnotes {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+main.content figcaption,
+main.content .caption {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+main.content h2 {
+  border-bottom: 1px solid var(--book-border);
+  padding-bottom: .35rem;
+}
+
+main.content a,
+#TOC .nav-link.active {
+  color: var(--book-accent);
+}
+
+main.content a[download].btn {
+  font-size: 15px;
+  color: var(--book-accent);
+  border-color: var(--book-accent);
+  border-radius: .4rem;
+  min-height: 44px;
+  padding: .45rem .85rem;
+  white-space: normal;
+}
+
+main.content a[download].btn:hover,
+main.content a[download].btn:focus-visible {
+  color: #fff;
+  background-color: var(--book-accent);
+}
+
+main.content blockquote {
+  border-inline-start: .2rem solid var(--book-border);
+  color: inherit;
+}
+
+main.content table {
+  font-family: "Noto Serif Bengali", serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+main.content table th,
+main.content table td {
+  border: 1px solid var(--book-border);
+  padding: .45rem .55rem;
+  vertical-align: top;
+}
+
+main.content table th {
+  background-color: var(--book-tint);
+  color: var(--book-ink);
+}
+
+main.content .cell-output-display,
+main.content .quarto-table-container {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+main.content figure:has(svg.mermaid-js) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 1.25rem auto 1.75rem;
+  padding: clamp(.65rem, 2vw, 1.25rem);
+  border: 1px solid var(--book-border);
+  border-radius: .65rem;
+  background: #f7fbfa;
+}
+
+main.content figure:has(svg.mermaid-js) > p:empty {
+  display: none;
+}
+
+main.content svg.mermaid-js {
+  display: block;
+  margin-inline: auto;
+  max-width: 100%;
+  height: auto;
+  --mermaid-font-family: "Noto Serif Bengali", serif;
+  --mermaid-font-weight: 500;
+  --mermaid-node-bg-color: var(--book-tint);
+  --mermaid-node-fg-color: var(--book-accent);
+  --mermaid-label-fg-color: var(--book-ink);
+  --mermaid-edge-color: var(--book-accent);
+}
+
+main.content svg.mermaid-js .flowchart-link {
+  stroke-width: 1.75px;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1 { font-size: 25px; }
+  h2 { font-size: 22px; }
+  h3 { font-size: 19px; }
+
+  main.content table {
+    font-size: 14px;
+    display: block;
+    width: 100% !important;
+    overflow-x: auto;
+  }
+
+  main.content :is(td, th) {
+    min-width: 5rem;
+  }
+}
+
+@media print {
+  body {
+    font-size: 12pt;
+  }
+
+  main.content table {
+    font-size: 10pt;
+  }
+
+  main.content a[download],
+  .sidebar,
+  .page-navigation {
+    display: none !important;
+  }
+
+  main.content :is(h2, h3) {
+    break-after: avoid;
+  }
+
+  main.content tr {
+    break-inside: avoid;
+  }
+}

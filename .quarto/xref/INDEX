@@ -1,0 +1,23 @@
+{
+  "index.qmd": {
+    "index.html": "60ff8da8"
+  },
+  "batch-01.qmd": {
+    "batch-01.html": "b8b448aa"
+  },
+  "batch-02.qmd": {
+    "batch-02.html": "d966afd8"
+  },
+  "batch-03.qmd": {
+    "batch-03.html": "e4068e21"
+  },
+  "batch-04.qmd": {
+    "batch-04.html": "672edae2"
+  },
+  "batch-05.qmd": {
+    "batch-05.html": "b61deb6d"
+  },
+  "batch-06.qmd": {
+    "batch-06.html": "5b95a2b4"
+  }
+}

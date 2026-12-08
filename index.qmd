@@ -1,0 +1,169 @@
+---
+toc: false
+---
+
+# সূচিপত্র {.unnumbered}
+
+```{=html}
+<style>
+.guide-contents-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  margin: 1rem 0;
+}
+.guide-contents-search label {
+  flex-basis: 100%;
+  font-weight: 600;
+}
+.guide-contents-search input {
+  flex: 1 1 15rem;
+  min-width: 0;
+  font: inherit;
+}
+.guide-contents-group {
+  border: 1px solid var(--book-border, #cddbd6);
+  border-radius: .4rem;
+  margin-block: .65rem;
+}
+.guide-contents-group summary {
+  background: var(--book-tint, #edf6f3);
+  cursor: pointer;
+  font-weight: 600;
+  padding: .6rem .8rem;
+}
+.guide-contents-group ul {
+  margin: .65rem 0;
+  padding-inline: 2rem .9rem;
+}
+.guide-contents-group li + li {
+  margin-block-start: .35rem;
+}
+#guide-contents [hidden] {
+  display: none !important;
+}
+</style>
+
+<nav id="guide-contents" aria-label="বইয়ের সূচিপত্র">
+  <div class="guide-contents-search" hidden>
+    <label for="guide-contents-query">ধারার নম্বর বা শিরোনাম দিয়ে খুঁজুন</label>
+    <input id="guide-contents-query" class="form-control" type="search" placeholder="যেমন ৬.২ বা চেকলিস্ট">
+    <button type="button" class="btn btn-outline-secondary">মুছুন</button>
+  </div>
+  <p class="guide-contents-status" aria-live="polite" hidden></p>
+<details class="guide-contents-group" open><summary>প্রথম পর্ব — ১ থেকে ৪.২</summary><ul>
+<li><a href="batch-01.html#sec-01">১. সংগঠন ও ব্যবস্থাপনা অনুবিভাগের ভিত্তি ও কর্মপরিধি</a></li>
+<li><a href="batch-01.html#sec-02">২. সংগঠন ও ব্যবস্থাপনা অনুবিভাগের উল্লেখযোগ্য কার্যাবলি</a></li>
+<li><a href="batch-01.html#sec-03">৩.রাজস্বখাতে স্থায়ী/অস্থায়ীভাবে পদ সৃজন</a></li>
+<li><a href="batch-01.html#sec-03-01">৩.১    পদ সৃজনে প্রশাসনিক মন্ত্রণালয়/বিভাগের করণীয়</a></li>
+<li><a href="batch-01.html#sec-03-02">৩.২ পদ সৃজনের ফ্লো-চার্ট</a></li>
+<li><a href="batch-01.html#sec-03-03">৩.৩ পদ সৃজনের চেকলিস্ট</a></li>
+<li><a href="batch-01.html#sec-04">৪. রাজস্বখাতে অস্থায়ীভাবে সৃজিত পদের মেয়াদ সংরক্ষণ</a></li>
+<li><a href="batch-01.html#sec-04-01">৪.১ পদের মেয়াদ সংরক্ষণের ক্ষেত্রে প্রশাসনিক মন্ত্রণালয়/বিভাগের করণীয়</a></li>
+<li><a href="batch-01.html#sec-04-02">৪.২  পদের মেয়াদ সংরক্ষণের ফ্লো-চার্ট</a></li>
+</ul></details>
+<details class="guide-contents-group" open><summary>দ্বিতীয় পর্ব — ৪.৩ থেকে ৬.৩</summary><ul>
+<li><a href="batch-02.html#sec-04-03">৪.৩ পদের মেয়াদ সংরক্ষণের চেকলিস্ট</a></li>
+<li><a href="batch-02.html#sec-05">৫. রাজস্বখাতে অস্থায়ীভাবে সৃজিত পদ স্থায়ীকরণ</a></li>
+<li><a href="batch-02.html#sec-05-01">৫.১  পদ স্থায়ীকরণে প্রশাসনিক মন্ত্রণালয়/বিভাগের করণীয়</a></li>
+<li><a href="batch-02.html#sec-05-02">৫.২  পদ স্থায়ীকরণের ফ্লো-চার্ট</a></li>
+<li><a href="batch-02.html#sec-05-03">৫.৩   পদ স্থায়ীকরণের চেকলিস্ট</a></li>
+<li><a href="batch-02.html#sec-06">৬.পদবি/পদনাম পরিবর্তন এবং পদমর্যাদা/বেতনস্কেল উন্নীতকরণ</a></li>
+<li><a href="batch-02.html#sec-06-01">৬.১ পদবি/পদনাম পরিবর্তন এবং পদমর্যাদা/বেতনস্কেল উন্নীতকরণে প্রশাসনিক মন্ত্রণালয়/ বিভাগের করণীয়</a></li>
+<li><a href="batch-02.html#sec-06-02">৬.২  পদবি/পদনাম পরিবর্তন এবং পদমর্যাদা/বেতনস্কেল উন্নীতকরণের ফ্লো-চার্ট</a></li>
+<li><a href="batch-02.html#sec-06-03">৬.৩ পদবি/পদনাম পরিবর্তন এবং পদমর্যাদা/বেতনস্কেল উন্নীতকরণে সংগঠন ও ব্যবস্থাপনা অনুবিভাগ সংশ্লিষ্ট বিধি অনুবিভাগের চেকলিস্ট</a></li>
+</ul></details>
+<details class="guide-contents-group" open><summary>তৃতীয় পর্ব — ৭ থেকে ৯.১</summary><ul>
+<li><a href="batch-03.html#sec-07">৭. পদ বিলুপ্তকরণ</a></li>
+<li><a href="batch-03.html#sec-07-01">৭.১  পদ বিলুপ্তকরণে প্রশাসনিক মন্ত্রণালয়/বিভাগের করণীয়</a></li>
+<li><a href="batch-03.html#sec-07-02">৭.২  পদ বিলুপ্তকরণের ফ্লো-চার্ট</a></li>
+<li><a href="batch-03.html#sec-08">৮. যানবাহন ও অফিস সরঞ্জামাদি টিওএন্ডই-তে অন্তর্ভুক্তকরণ</a></li>
+<li><a href="batch-03.html#sec-08-01">৮.১  যানবাহন ও অফিস সরঞ্জামাদি টিওএন্ডই-তে অন্তর্ভুক্তকরণে প্রশাসনিক মন্ত্রণালয়/বিভাগের করণীয়</a></li>
+<li><a href="batch-03.html#sec-08-02">৮.২  যানবাহন ও অফিস সরঞ্জামাদি টিওএন্ডই-তে অন্তর্ভুক্তকরণের ফ্লো-চার্ট</a></li>
+<li><a href="batch-03.html#sec-08-03">৮.৩যানবাহন টিওএন্ডই-তে অন্তর্ভুক্তকরণের চেকলিস্ট</a></li>
+<li><a href="batch-03.html#sec-09">৯.সাংগঠনিক কাঠামো হালনাগাদকরণ/অনুমোদন</a></li>
+<li><a href="batch-03.html#sec-09-01">৯.১  সাংগঠনিক কাঠামো হালনাগাদকরণ/অনুমোদনে প্রশাসনিক মন্ত্রণালয়/বিভাগের করণীয়</a></li>
+</ul></details>
+<details class="guide-contents-group" open><summary>চতুর্থ পর্ব — ৯.২ থেকে ১১</summary><ul>
+<li><a href="batch-04.html#sec-09-02">৯.২  সাংগঠনিক কাঠামো হালনাগাদকরণ/অনুমোদনের ফ্লো-চার্ট</a></li>
+<li><a href="batch-04.html#sec-09-03">৯.৩সাংগঠনিক কাঠামো হালনাগাগদকরণ/অনুমোদনের চেকলিস্ট</a></li>
+<li><a href="batch-04.html#sec-10">১০.শূন্যপদ পূরণের জন্য নিয়োগের ছাড়পত্র প্রদান</a></li>
+<li><a href="batch-04.html#sec-10-01">১০.১ জনপ্রশাসন মন্ত্রণালয় ও এর অধীন কার্যালয়সমূহ, বিভাগ ও জেলাসমূহের রাজস্বখাতে সরাসরি নিয়োগযোগ্য শূন্যপদ এবং মন্ত্রণালয়/বিভাগ/কার্যালয়সমূহের রাজস্বখাতে সরাসরি নিয়োগযোগ্য শূন্যপদের সংরক্ষিত ১০% পদ পূরণে ছাড়পত্র প্রদানের ক্ষেত্রে করণীয়</a></li>
+<li><a href="batch-04.html#sec-10-02">১০.২ জনপ্রশাসন মন্ত্রণালয় ও এর অধীন কার্যালয়সমূহের রাজস্বখাতে সরাসরি নিয়োগযোগ্য শূন্যপদ ও সকল মন্ত্রণালয়/বিভাগ/কার্যালয়সমূহের ১০% সংরক্ষিত শূন্যপদ পূরণসংক্রান্ত ছাড়পত্রের ফ্লো-চার্ট</a></li>
+<li><a href="batch-04.html#sec-10-03">১০.৩ সরাসরি ভিত্তিতে শূন্যপদ পূরণের ছাড়পত্রের প্রস্তাব প্রেরণের ক্ষেত্রে প্রয়োজনীয় তথ্যাবলি সরবরাহের ছক ‘ক’</a></li>
+<li><a href="batch-04.html#sec-10-04">১০.৪ রাজস্বখাতে সরাসরি নিয়োগযোগ্য শূন্যপদ পূরণের জন্য ছাড়পত্রের চেকলিস্ট</a></li>
+<li><a href="batch-04.html#sec-10-05">১০.৫ সরাসরি নিয়োগযোগ্য শূন্যপদের ১০% হিসাবে সংরক্ষিত শূন্যপদ পূরণসংক্রান্ত ছাড়পত্রের চেকলিস্ট</a></li>
+<li><a href="batch-04.html#sec-11">১১.   মন্ত্রণালয়/বিভাগ/কার্যালয়সমূহের রাজস্বখাতে বিলুপ্ত পদের জনবল উদ্বৃত্ত ঘোষণা</a></li>
+</ul></details>
+<details class="guide-contents-group" open><summary>পঞ্চম পর্ব — ১১.১ থেকে ১৪</summary><ul>
+<li><a href="batch-05.html#sec-11-01">১১.১ মন্ত্রণালয়/বিভাগ/কার্যালয়সমূহের রাজস্বখাতে বিলুপ্ত পদের জনবল উদ্বৃত্ত ঘোষণার ক্ষেত্রে করণীয়</a></li>
+<li><a href="batch-05.html#sec-11-02">১১.২ মন্ত্রণালয়/বিভাগ/কার্যালয়সমূহের রাজস্বখাতে বিলুপ্ত পদের জনবল উদ্বৃত্ত ঘোষণা সংক্রান্ত ফ্লো-চার্ট</a></li>
+<li><a href="batch-05.html#sec-12">১২.   মন্ত্রণালয়/বিভাগ/কার্যালয়মূহের রাজস্বখাতের উদ্বৃত্ত জনবল আত্তীকরণ</a></li>
+<li><a href="batch-05.html#sec-12-01">১২.১ মন্ত্রণালয়/বিভাগ/কার্যালয়মূহের রাজস্বখাতের উদ্বৃত্ত জনবল আত্তীকরণের ক্ষেত্রে করণীয়</a></li>
+<li><a href="batch-05.html#sec-12-02">১২.২   মন্ত্রণালয়/বিভাগ/কার্যালয়ের উদ্বৃত্ত জনবল আত্তীকরণের ফ্লো-চার্ট</a></li>
+<li><a href="batch-05.html#sec-12-03">১২.৩বিলুপ্তকৃত পদের বিপরীতে কর্মরত উদ্বৃত্ত ঘোষিত কর্মকর্তা/কর্মচারীদের আত্তীকরণের লক্ষ্যে তাদের চাকরি সংশ্লিষ্ট তথ্যাবলিসংক্রান্ত  ছক ‘খ’</a></li>
+<li><a href="batch-05.html#sec-12-04">১২.৪  মন্ত্রণালয়/বিভাগ/কার্যালয়ের উদ্বৃত্ত জনবল আত্তীকরণের চেকলিস্ট</a></li>
+<li><a href="batch-05.html#sec-13">১৩. সংগঠন ও ব্যবস্থাপনা অনুবিভাগের কার্যাবলি সংশ্লিষ্ট গুরুত্বপূর্ণ পরিপত্র/আদেশসমূহ</a></li>
+<li><a href="batch-05.html#sec-14">১৪. সংগঠন ও ব্যবস্থাপনা অনুবিভাগের আওতাধীন বিভিন্ন শাখার কার্যবন্টন</a></li>
+</ul></details>
+<details class="guide-contents-group" open><summary>ষষ্ঠ পর্ব — ১৫</summary><ul>
+<li><a href="batch-06.html#sec-15">১৫. সংগঠন ও ব্যবস্থাপনা অনুবিভাগের কার্যাবলি সংশ্লিষ্ট সাধারণ শর্তাবলির নমুনা</a></li>
+</ul></details>
+</nav>
+
+<script>
+(() => {
+  const contents = document.getElementById("guide-contents");
+  const controls = contents.querySelector(".guide-contents-search");
+  const input = contents.querySelector("input");
+  const status = contents.querySelector(".guide-contents-status");
+  const groups = [...contents.querySelectorAll("details")].map(group => ({
+    group,
+    entries: [...group.querySelectorAll("li")].map(item => ({
+      item,
+      text: normalize(item.textContent)
+    }))
+  }));
+  const total = groups.reduce((count, { entries }) => count + entries.length, 0);
+  const number = new Intl.NumberFormat("bn");
+
+  function normalize(text) {
+    return text.normalize("NFC")
+      .replace(/[০-৯]/g, digit => "০১২৩৪৫৬৭৮৯".indexOf(digit))
+      .replace(/[\u200b-\u200d\ufeff]/g, "")
+      .toLowerCase()
+      .trim();
+  }
+
+  function filter() {
+    const query = normalize(input.value);
+    const terms = query ? query.split(/\s+/) : [];
+    let matches = 0;
+    for (const { group, entries } of groups) {
+      let count = 0;
+      for (const { item, text } of entries) {
+        item.hidden = !terms.every(term => text.includes(term));
+        if (!item.hidden) count += 1;
+      }
+      group.hidden = count === 0;
+      if (query && count > 0) group.open = true;
+      matches += count;
+    }
+    status.textContent = matches
+      ? `${number.format(total)}টির মধ্যে ${number.format(matches)}টি ধারা`
+      : "কোনো ধারা পাওয়া যায়নি।";
+  }
+
+  input.addEventListener("input", filter);
+  controls.querySelector("button").addEventListener("click", () => {
+    input.value = "";
+    filter();
+    input.focus();
+  });
+  controls.hidden = false;
+  status.hidden = false;
+  filter();
+})();
+</script>
+```

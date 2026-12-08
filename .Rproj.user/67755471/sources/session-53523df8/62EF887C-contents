@@ -1,0 +1,40 @@
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - "downloads/*.docx"
+
+book:
+  title: "সংগঠন ও ব্যবস্থাপনা নির্দেশিকা"
+  subtitle: "দ্বিতীয় সংস্করণ · আগস্ট, ২০২৬"
+  author: "জনপ্রশাসন মন্ত্রণালয়"
+  search: true
+  page-navigation: true
+  sidebar:
+    style: docked
+    background: light
+    collapse-level: 1
+  chapters:
+    - index.qmd
+    - batch-01.qmd
+    - batch-02.qmd
+    - batch-03.qmd
+    - batch-04.qmd
+    - batch-05.qmd
+    - batch-06.qmd
+lang: bn
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    mainfont: "Noto Serif Bengali"
+    fontsize: 18px
+    linestretch: 1.8
+    number-sections: false
+    toc: true
+    toc-depth: 3
+    toc-location: right
+
+editor: source
+
